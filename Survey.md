@@ -1,6 +1,8 @@
 Survey to launch at the end of the session
 Questions extracted from GitHub Research:https://github.blog/2022-09-07-research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/ 
 
+YES/NO Questions:
+
 1) When using Copilot ... I am more productive
 2) When using Copilot ... I am less frustrated when coding
 3) When using Copilot --- O am more fulfilled with my job
