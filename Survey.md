@@ -1,3 +1,24 @@
+Survey to lauch at the beggingin of the session
+
+1) Seniority (years of dev experience)
+2) Main current programming language
+3) Other programming language
+4) Hours currently spent coding per week
+5) What type development tasks take you most of your time
+6) Expectations of how can the product (Copilot) help you
+7) Expectations of the session with CoPilot
+
+Spanish version
+
+1) Antigüedad (años de experiencia en desarrollo)
+2) Lenguaje principal de programación actual 
+3) Otros lenguajes de programación
+4) Horas actualmente dedicadas al desarrollo de código por semana
+5) Qué tipo de tareas de desarrollo te llevan la mayor parte de su tiempo
+6) Expectativas de cómo puede ayudarte el producto (Copilot)
+7) Expectativas de la sesión con CoPilot
+
+
 Survey to launch at the end of the session
 Questions extracted from GitHub Research:https://github.blog/2022-09-07-research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/ 
 
