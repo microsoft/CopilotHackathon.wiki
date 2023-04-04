@@ -8,7 +8,7 @@ Survey to lauch at the beggingin of the session
 6) Expectations of how can the product (Copilot) help you
 7) Expectations of the session with CoPilot
 
-Spanish version
+Versión española
 
 1) Antigüedad (años de experiencia en desarrollo)
 2) Lenguaje principal de programación actual 
