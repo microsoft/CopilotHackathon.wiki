@@ -4,7 +4,7 @@ GitHub Copilot Hackaton - 20 Abril
 
 09:30h Opening y Keynote
 
-10:00 Presentacion tecnica (Copilot+CodeSpace+Demo+Explicar challege) 
+10:00 Presentacion tecnica (Copilot+CodeSpace+Demo+Explicar challenge) 
 
 10:30h Hackathon Challenges 
 
